@@ -11,6 +11,9 @@
     "react-scripts": "3.4.0",
     "uuid": "^7.0.2"
   },
+  "overrides": {
+    "browserslist": "^4.28.7"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
